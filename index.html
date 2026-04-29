@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Euno | Pricing &amp; LMS Solutions</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#005090",
+                        navy: "#00244d",
+                        "background-light": "#ffffff",
+                        "background-dark": "#0a0f1a",
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                        sans: ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        body { font-family: 'Poppins', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #005090 0%, #00244d 100%);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #005090;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 antialiased overflow-x-hidden">
+    <nav
+        class="fixed top-0 w-full z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <img alt="Euno Logo" class="h-8 dark:invert" src="images/euno.svg" />
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Plataforma</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Soluciones</a>
+                <a class="text-sm font-semibold text-primary" href="#">Precios</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#simulador">Simular</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Empresa</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button
+                    class="px-6 py-2.5 border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 rounded-full text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+                    Solicitar Demo
+                </button>
+                <button
+                    class="px-6 py-2.5 bg-primary text-white rounded-full text-sm font-semibold hover:bg-[#003d6e] transition-all shadow-lg shadow-primary/20">
+                    Contactar Ventas
+                </button>
+            </div>
+        </div>
+    </nav>
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-xs font-bold uppercase tracking-wider mb-6">
+                    Soluciones LMS Modernas
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-navy dark:text-white leading-[1.1] mb-8">
+                    Escala tu talento con <span class="text-primary">Euno</span>.
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 mb-10 leading-relaxed max-w-xl">
+                    Descubre nuestra nueva estructura de precios modular. Paga solo por lo que necesitas y escala a
+                    medida que tu organización crece.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a class="px-8 py-4 bg-primary text-white rounded-xl font-bold flex items-center gap-2 group transition-all hover:translate-y-[-2px]"
+                        href="#pricing">
+                        Ver Planes
+                        <span
+                            class="material-symbols-outlined text-base group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </a>
+                    <a class="px-8 py-4 border-2 border-slate-200 dark:border-slate-800 rounded-xl font-bold hover:bg-slate-50 dark:hover:bg-slate-900 transition-all"
+                        href="#simulador">
+                        Probar Simulador
+                    </a>
+                </div>
+            </div>
+            <div class="relative group">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-r from-primary to-navy rounded-3xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity">
+                </div>
+                <img alt="Modern Office Environment"
+                    class="relative rounded-3xl shadow-2xl border border-slate-200 dark:border-white/10 object-cover h-[500px] w-full"
+                    src="images/eunoeddigital.png" />
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-slate-50 dark:bg-slate-900/50" id="pricing">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy dark:text-white mb-4">Plan</h2>
+                <p class="text-slate-600 dark:text-slate-400">Tu infraestructura base para el aprendizaje digital</p>
+            </div>
+            <div
+                class="max-w-4xl mx-auto bg-white dark:bg-background-dark rounded-[2.5rem] shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800 flex flex-col md:flex-row">
+                <div class="flex-1 p-10 lg:p-14">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="p-3 bg-blue-50 dark:bg-primary/10 rounded-2xl">
+                            <img alt="Euno Icon" class="h-8"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh87DFhCwq_NdEFqu144jFspLJ0EeyrfDak_-N_glmqIL5gZ8Z0OVGetPPkYFeXY9syaJBOFr1lWCgeYXTO5A05KbdKPJwvoUnzhiyml7jjjmF-r4UEzsUzonR-MRf1uTio0T3SkQyyo6kvXx-RJCr18KdYQKx3L1ZURfet7Nlua_53Xq1PzjU26TiXHMVhEZNG0BLENE5E-qJhOQ2t9n8E6VGUskH3X3IL4jKMjB8qNQmJjy7yPlr6TL_TWfx3OroStnIF_jT_eLd" />
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy dark:text-white">Plan Core</h3>
+                    </div>
+                    <ul class="space-y-6 mb-10">
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">LMS Personalizado &amp;
+                                Hosting</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">Hasta 500 usuarios
+                                Activos</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">10 Cursos Maestros
+                                incluidos</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">Mantenimiento y Soporte
+                                Silver</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">Reporte de completitud y
+                                registro de usuarios</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <span
+                                class="material-symbols-outlined text-primary bg-blue-50 dark:bg-blue-900/20 p-1.5 rounded-full text-lg">check</span>
+                            <span class="text-slate-600 dark:text-slate-300 font-medium">Acompañamiento de Aura (nuestro
+                                agente de IA)</span>
+                        </li>
+                    </ul>
+                    <div class="pt-8 border-t border-slate-100 dark:border-slate-800 flex items-center gap-4">
+                        <span class="material-symbols-outlined text-slate-400">info</span>
+                        <p class="text-xs text-slate-500 dark:text-slate-500">Requiere compromiso anual. Facturado
+                            anualmente.</p>
+                    </div>
+                </div>
+                <div
+                    class="md:w-[400px] gradient-bg p-10 lg:p-14 flex flex-col justify-center items-center text-white text-center">
+                    <p class="text-blue-200 uppercase tracking-widest text-sm font-bold mb-4">Inversión Mensual</p>
+                    <div class="mb-4">
+                        <span class="text-xl align-top font-bold opacity-70">$</span>
+                        <span class="text-6xl font-black tracking-tighter">2.300.000</span>
+                    </div>
+                    <p class="text-lg font-medium mb-10 text-blue-100">COP / Mes</p>
+                    <button
+                        class="w-full py-4 bg-white text-navy font-extrabold rounded-2xl hover:bg-blue-50 transition-all shadow-xl">
+                        Empezar Ahora
+                    </button>
+                    <p class="mt-6 text-sm text-blue-200/80">Sin costos ocultos de instalación</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-white dark:bg-background-dark">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-4xl font-extrabold text-navy dark:text-white mb-4 leading-tight">Módulos Add-ons
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 max-w-xl">
+                        Personaliza tu experiencia añadiendo funcionalidades específicas de acuerdo a los objetivos de
+                        tu empresa.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 bg-slate-100 dark:bg-slate-800 p-1 rounded-full">
+                    <button class="px-6 py-2 bg-white dark:bg-slate-700 shadow-sm rounded-full text-sm font-bold">Base +
+                        Add-ons</button>
+                    <button class="px-6 py-2 text-sm font-bold text-slate-500 hover:text-navy">Custom
+                        Enterprise</button>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="group relative p-8 bg-slate-50 dark:bg-slate-900 rounded-[2rem] border border-transparent hover:border-primary/20 hover:shadow-2xl transition-all duration-300">
+                    <div class="flex justify-between items-start mb-8">
+                        <div
+                            class="p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-primary text-3xl">vpn_key</span>
+                        </div>
+                        <span
+                            class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-bold rounded-lg">+15%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy dark:text-white mb-3">Ingreso Personalizado</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                        SSO, Ingreso por directorio activo.
+                    </p>
+                    <button class="text-primary font-bold text-sm flex items-center gap-2 group/btn">
+                        Saber más <span
+                            class="material-symbols-outlined text-base group-hover/btn:translate-x-1 transition-transform">add</span>
+                    </button>
+                </div>
+                <div
+                    class="group relative p-8 bg-slate-50 dark:bg-slate-900 rounded-[2rem] border border-transparent hover:border-primary/20 hover:shadow-2xl transition-all duration-300">
+                    <div class="flex justify-between items-start mb-8">
+                        <div
+                            class="p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-primary text-3xl">insights</span>
+                        </div>
+                        <span
+                            class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-bold rounded-lg">+15%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy dark:text-white mb-3">Analítica Pro</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                        Dashboards avanzados, reportes automáticos y métricas detalladas de desempeño por usuario,
+                        análisis de visualización de contenido.
+                    </p>
+                    <button class="text-primary font-bold text-sm flex items-center gap-2 group/btn">
+                        Saber más <span
+                            class="material-symbols-outlined text-base group-hover/btn:translate-x-1 transition-transform">add</span>
+                    </button>
+                </div>
+                <div
+                    class="group relative p-8 bg-slate-50 dark:bg-slate-900 rounded-[2rem] border border-transparent hover:border-primary/20 hover:shadow-2xl transition-all duration-300">
+                    <div class="flex justify-between items-start mb-8">
+                        <div
+                            class="p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-primary text-3xl">sports_esports</span>
+                        </div>
+                        <span
+                            class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-bold rounded-lg">+20%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy dark:text-white mb-3">Gamificación Avanzada</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                        Sistemas de puntos, insignias, tablas de clasificación y recompensas para aumentar el
+                        engagement.
+                    </p>
+                    <button class="text-primary font-bold text-sm flex items-center gap-2 group/btn">
+                        Saber más <span
+                            class="material-symbols-outlined text-base group-hover/btn:translate-x-1 transition-transform">add</span>
+                    </button>
+                </div>
+                <div class="group relative p-8 bg-slate-50 dark:bg-slate-900 rounded-[2rem] border border-transparent hover:border-primary/20 hover:shadow-2xl transition-all duration-300"
+                    style="display: none
+                    ;">
+                    <div class="flex justify-between items-start mb-8">
+                        <div
+                            class="p-4 bg-white dark:bg-slate-800 rounded-2xl shadow-sm group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-primary text-3xl">hub</span>
+                        </div>
+                        <span
+                            class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-primary dark:text-blue-300 text-sm font-bold rounded-lg">+25%</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy dark:text-white mb-3">Integración RRHH</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                        Conecta Euno con SAP, Workday u otros sistemas de gestión de personal automáticamente.
+                    </p>
+                    <button class="text-primary font-bold text-sm flex items-center gap-2 group/btn">
+                        Saber más <span
+                            class="material-symbols-outlined text-base group-hover/btn:translate-x-1 transition-transform">add</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-navy text-white overflow-hidden relative">
+        <div
+            class="absolute top-0 right-0 w-1/2 h-full bg-primary/10 blur-[120px] rounded-full translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold mb-4">Niveles de Servicio (SLA)</h2>
+                <p class="text-blue-200/80">Elige el respaldo que tu operación necesita</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-10 rounded-[2rem] flex flex-col items-center text-center">
+                    <div
+                        class="w-16 h-16 bg-slate-400/20 rounded-full flex items-center justify-center mb-6 border border-slate-400/30">
+                        <span class="material-symbols-outlined text-slate-300 text-3xl">verified_user</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Silver</h3>
+                    <div class="text-primary bg-white px-3 py-1 rounded-full text-xs font-black uppercase mb-6">Incluido
+                    </div>
+                    <p class="text-blue-100/70 text-sm mb-8">Soporte técnico y acompañamiento con tiempos de respuesta
+                        de 24h a 48h, actualizaciones de
+                        seguridad y
+                        manuales de usuario.</p>
+                </div>
+                <div
+                    class="glass-card p-10 rounded-[2rem] flex flex-col items-center text-center border-primary/40 shadow-2xl scale-105 z-20 bg-primary/20">
+                    <div
+                        class="w-16 h-16 bg-yellow-500/20 rounded-full flex items-center justify-center mb-6 border border-yellow-500/30">
+                        <span class="material-symbols-outlined text-yellow-400 text-3xl">stars</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Gold</h3>
+                    <div class="text-yellow-400 font-bold mb-6">+25%</div>
+                    <p class="text-blue-100/70 text-sm mb-8">Respuesta prioritaria &lt; 4h, Customer Success Manager
+                        dedicado y asesoría trimestral.</p>
+                </div>
+                <div class="glass-card p-10 rounded-[2rem] flex flex-col items-center text-center">
+                    <div
+                        class="w-16 h-16 bg-blue-400/20 rounded-full flex items-center justify-center mb-6 border border-blue-400/30">
+                        <span class="material-symbols-outlined text-blue-300 text-3xl">diamond</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Platinum</h3>
+                    <div class="text-blue-300 font-bold mb-6">+50%</div>
+                    <p class="text-blue-100/70 text-sm mb-8">Soporte 24/7 (días laborales), soporte en sitio,
+                        integraciones
+                        personalizadas y roadmap prioritario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-slate-50 dark:bg-slate-900/30">
+        <div class="max-w-5xl mx-auto px-6">
+            <div
+                class="bg-white dark:bg-background-dark p-12 rounded-[2.5rem] shadow-xl border border-slate-100 dark:border-slate-800 flex flex-wrap gap-12 justify-center items-center text-center">
+                <div class="flex-1 min-w-[200px]">
+                    <span class="text-4xl font-extrabold text-primary block mb-2">$4.500 <span
+                            class="text-lg font-bold">COP</span></span>
+                    <p class="text-slate-500 text-sm font-medium">Por usuario adicional</p>
+                </div>
+                <div class="w-px h-16 bg-slate-200 dark:bg-slate-800 hidden md:block"></div>
+                <div class="flex-1 min-w-[200px]">
+                    <span class="text-4xl font-extrabold text-navy dark:text-white block mb-2">FREE</span>
+                    <p class="text-slate-500 text-sm font-medium">Costo de instalación</p>
+                </div>
+                <div class="w-px h-16 bg-slate-200 dark:bg-slate-800 hidden md:block"></div>
+                <div class="flex-1 min-w-[200px]">
+                    <span class="text-4xl font-extrabold text-navy dark:text-white block mb-2">1 AÑO</span>
+                    <p class="text-slate-500 text-sm font-medium">Compromiso mínimo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 px-6 bg-white dark:bg-background-dark scroll-mt-20" id="simulador">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-navy dark:text-white mb-4">Simulador de Cotización</h2>
+                <p class="text-slate-600 dark:text-slate-400">Calcula tu inversión personalizada en tiempo real</p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-2 space-y-12">
+                    <div
+                        class="bg-slate-50 dark:bg-slate-900/50 p-8 rounded-3xl border border-slate-200 dark:border-slate-800">
+                        <div class="flex justify-between items-center mb-8">
+                            <div>
+                                <h3 class="text-lg font-bold text-navy dark:text-white">Número de Usuarios</h3>
+                                <p class="text-sm text-slate-500">Mínimo 500 usuarios base</p>
+                            </div>
+                            <div
+                                class="px-6 py-2 bg-white dark:bg-background-dark rounded-xl border-2 border-primary text-primary font-bold text-xl flex items-center">
+                                <input type="number" id="user-count-display" value="500"
+                                    class="w-20 bg-transparent border-none text-center focus:ring-0 p-0 font-bold text-xl text-primary appearance-none -moz-appearance-textfield [&::-webkit-inner-spin-button]:appearance-none">
+                            </div>
+                        </div>
+                        <input
+                            class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-primary"
+                            id="user-slider" max="10000" min="500" step="100" type="range" value="500" />
+                        <div
+                            class="flex justify-between mt-4 text-xs font-medium text-slate-400 uppercase tracking-wider">
+                            <span>500 Usuarios</span>
+                            <span>10,000 Usuarios</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-navy dark:text-white mb-6">Selecciona tus Add-ons</h3>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <label
+                                class="group relative flex flex-col p-6 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input
+                                    class="absolute top-4 right-4 rounded border-slate-300 text-primary focus:ring-primary addon-checkbox"
+                                    data-percentage="0.15" type="checkbox" />
+                                <span class="material-symbols-outlined text-primary mb-3">vpn_key</span>
+                                <span class="font-bold text-navy dark:text-white block">Ingreso Personalizado</span>
+                                <span class="text-xs text-slate-500 mt-1">+15% sobre base</span>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        SSO, Ingreso por directorio activo.
+                                    </p>
+                                </div>
+                            </label>
+                            <label
+                                class="group relative flex flex-col p-6 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input
+                                    class="absolute top-4 right-4 rounded border-slate-300 text-primary focus:ring-primary addon-checkbox"
+                                    data-percentage="0.15" type="checkbox" />
+                                <span class="material-symbols-outlined text-primary mb-3">insights</span>
+                                <span class="font-bold text-navy dark:text-white block">Analítica Pro</span>
+                                <span class="text-xs text-slate-500 mt-1">+15% sobre base</span>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Dashboards avanzados, reportes automáticos y métricas detalladas de
+                                        desempeño por usuario.
+                                    </p>
+                                </div>
+                            </label>
+                            <label
+                                class="group relative flex flex-col p-6 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input
+                                    class="absolute top-4 right-4 rounded border-slate-300 text-primary focus:ring-primary addon-checkbox"
+                                    data-percentage="0.20" type="checkbox" />
+                                <span class="material-symbols-outlined text-primary mb-3">sports_esports</span>
+                                <span class="font-bold text-navy dark:text-white block">Gamificación</span>
+                                <span class="text-xs text-slate-500 mt-1">+20% sobre base</span>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Sistemas de puntos, insignias, tablas de clasificación y recompensas para
+                                        aumentar el engagement.
+                                    </p>
+                                </div>
+                            </label>
+                            <label
+                                class="group relative flex flex-col p-6 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-blue-50/30"
+                                style="display: none;">
+                                <input
+                                    class="absolute top-4 right-4 rounded border-slate-300 text-primary focus:ring-primary addon-checkbox"
+                                    data-percentage="0.25" type="checkbox" />
+                                <span class="material-symbols-outlined text-primary mb-3">hub</span>
+                                <span class="font-bold text-navy dark:text-white block">Integración RRHH</span>
+                                <span class="text-xs text-slate-500 mt-1">+25% sobre base</span>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Conecta Euno con SAP, Workday u otros sistemas de gestión de personal
+                                        automáticamente.
+                                    </p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-navy dark:text-white mb-6">Nivel de Soporte (SLA)</h3>
+                        <div class="flex flex-col md:flex-row gap-4">
+                            <label
+                                class="group flex-1 relative flex items-center gap-4 p-5 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input checked=""
+                                    class="w-5 h-5 border-slate-300 text-primary focus:ring-primary sla-radio"
+                                    data-percentage="0" name="sla" type="radio" value="silver" />
+                                <div>
+                                    <span class="font-bold text-navy dark:text-white block">Silver</span>
+                                    <span class="text-xs text-slate-500">Incluido (0%)</span>
+                                </div>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Soporte técnico estándar, actualizaciones de seguridad y manuales de usuario.
+                                    </p>
+                                </div>
+                            </label>
+                            <label
+                                class="group flex-1 relative flex items-center gap-4 p-5 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input class="w-5 h-5 border-slate-300 text-primary focus:ring-primary sla-radio"
+                                    data-percentage="0.25" name="sla" type="radio" value="gold" />
+                                <div>
+                                    <span class="font-bold text-navy dark:text-white block">Gold</span>
+                                    <span class="text-xs text-slate-500">+25%</span>
+                                </div>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Respuesta prioritaria &lt; 4h, Customer Success Manager dedicado y asesoría
+                                        trimestral.
+                                    </p>
+                                </div>
+                            </label>
+                            <label
+                                class="group flex-1 relative flex items-center gap-4 p-5 bg-white dark:bg-slate-900 rounded-2xl border-2 border-slate-100 dark:border-slate-800 cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-blue-50/30">
+                                <input class="w-5 h-5 border-slate-300 text-primary focus:ring-primary sla-radio"
+                                    data-percentage="0.50" name="sla" type="radio" value="platinum" />
+                                <div>
+                                    <span class="font-bold text-navy dark:text-white block">Platinum</span>
+                                    <span class="text-xs text-slate-500">+50%</span>
+                                </div>
+                                <div
+                                    class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-60 p-3 bg-white/60 backdrop-blur-md rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20 pointer-events-none border border-white/20">
+                                    <p class="text-xs text-[#00244d] font-medium text-center leading-relaxed">
+                                        Soporte 24/7, soporte en sitio, integraciones personalizadas y roadmap
+                                        prioritario.
+                                    </p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-1">
+                    <div class="sticky top-32 p-10 gradient-bg rounded-[2.5rem] text-white shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-8">Resumen de Inversión</h3>
+                        <div class="space-y-6 mb-10 pb-10 border-b border-white/10">
+                            <div class="flex justify-between items-center text-blue-100">
+                                <span class="text-sm">Base (500 usuarios)</span>
+                                <span class="font-semibold">$2.300.000</span>
+                            </div>
+                            <div class="flex justify-between items-center text-blue-100">
+                                <span class="text-sm">Usuarios Adicionales</span>
+                                <span class="font-semibold" id="extra-users-cost">$0</span>
+                            </div>
+                            <div class="flex justify-between items-center text-blue-100">
+                                <span class="text-sm">Módulos &amp; SLA</span>
+                                <span class="font-semibold" id="addons-total-cost">$0</span>
+                            </div>
+                        </div>
+                        <div class="mb-10">
+                            <p class="text-blue-200 text-sm font-bold uppercase tracking-widest mb-2">Total Mensual
+                                Estimado</p>
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-2xl font-bold text-blue-300">$</span>
+                                <span class="text-5xl font-black tracking-tighter"
+                                    id="total-price-display">2.300.000</span>
+                            </div>
+                            <p class="text-blue-200/60 text-xs mt-4 italic">* Validez de la cotización: 30 días. Sujeto
+                                a términos contractuales.</p>
+                        </div>
+                        <div class="space-y-4">
+                            <button id="download-pdf"
+                                class="w-full py-4 bg-white text-navy font-extrabold rounded-2xl hover:bg-blue-50 transition-all flex items-center justify-center gap-2 group">
+                                <span class="material-symbols-outlined text-xl">download</span>
+                                Descargar Cotización
+                            </button>
+                            <button
+                                class="w-full py-4 bg-navy/30 border border-white/20 text-white font-bold rounded-2xl hover:bg-navy/50 transition-all">
+                                Contactar a Ventas
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-navy py-20 px-6 text-white/60">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <img alt="Euno Logo" class="h-10 mb-8 brightness-0 invert opacity-80" src="images/logoeuno.png" />
+                    <p class="max-w-sm mb-8 text-white/40 leading-relaxed">
+                        Transformamos la capacitación corporativa en una experiencia de aprendizaje moderna, ágil y
+                        escalable.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-lg">public</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                            href="#">
+                            <span class="material-symbols-outlined text-lg">share</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Plataforma</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">LMS Core</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Analítica</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Seguridad</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Integraciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6">Compañía</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Acerca de nosotros</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contactos</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Política de privacidad</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Soporte</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+                <p>© 2024 Euno Platform. Todos los derechos reservados.</p>
+                <div class="flex gap-8">
+                    <a class="hover:text-white" href="#">Términos</a>
+                    <a class="hover:text-white" href="#">Privacidad</a>
+                    <a class="hover:text-white" href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const userSlider = document.getElementById('user-slider');
+        const userCountDisplay = document.getElementById('user-count-display');
+        const totalPriceDisplay = document.getElementById('total-price-display');
+        const extraUsersCostDisplay = document.getElementById('extra-users-cost');
+        const addonsTotalCostDisplay = document.getElementById('addons-total-cost');
+        const addonCheckboxes = document.querySelectorAll('.addon-checkbox');
+        const slaRadios = document.querySelectorAll('.sla-radio');
+        function formatNumber(num) {
+            return new Intl.NumberFormat('es-CO').format(num);
+        }
+        function calculateTotal() {
+            const basePrice = 1800000;
+            // Use input value as source of truth for precision
+            let users = parseInt(userCountDisplay.value);
+
+            // Validation: < 500 is invalid for pricing
+            if (isNaN(users) || users < 500) {
+                userCountDisplay.classList.add('text-[#ff2442]');
+                userCountDisplay.classList.remove('text-primary');
+                // No sum generated
+                extraUsersCostDisplay.textContent = '$0';
+                addonsTotalCostDisplay.textContent = '$0';
+                totalPriceDisplay.textContent = '0';
+                return;
+            }
+
+            // Valid count
+            userCountDisplay.classList.remove('text-[#ff2442]');
+            userCountDisplay.classList.add('text-primary');
+
+            const extraUsers = Math.max(0, users - 500);
+            const extraUsersCost = extraUsers * 4500;
+            const subtotal = basePrice + extraUsersCost;
+            let addonPercentage = 0;
+            addonCheckboxes.forEach(checkbox => {
+                if (checkbox.checked) {
+                    addonPercentage += parseFloat(checkbox.dataset.percentage);
+                }
+            });
+            let slaPercentage = 0;
+            slaRadios.forEach(radio => {
+                if (radio.checked) {
+                    slaPercentage = parseFloat(radio.dataset.percentage);
+                }
+            });
+            const totalPercentage = addonPercentage + slaPercentage;
+            const addonsCost = subtotal * totalPercentage;
+            const total = subtotal + addonsCost;
+
+            // Sync formatting check only
+            extraUsersCostDisplay.textContent = '$' + formatNumber(extraUsersCost);
+            addonsTotalCostDisplay.textContent = '$' + formatNumber(Math.round(addonsCost));
+            totalPriceDisplay.textContent = formatNumber(Math.round(total));
+        }
+
+        userCountDisplay.addEventListener('input', function () {
+            let val = parseInt(this.value);
+
+            // Sync slider if within valid range, but don't force input to match slider steps
+            if (!isNaN(val) && val >= 500 && val <= 10000) {
+                userSlider.value = val;
+            }
+            calculateTotal();
+        });
+
+        userSlider.addEventListener('input', function () {
+            userCountDisplay.value = this.value;
+            calculateTotal();
+        });
+
+        addonCheckboxes.forEach(cb => cb.addEventListener('change', calculateTotal));
+        slaRadios.forEach(radio => radio.addEventListener('change', calculateTotal));
+        // Initial calculation
+        calculateTotal();
+
+        // PDF Generation
+        document.getElementById('download-pdf').addEventListener('click', function () {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+
+            // Set font
+            doc.setFont("helvetica");
+
+            // Define colors
+            const primaryColor = [0, 80, 144]; // #005090
+            const navyColor = [0, 36, 77]; // #00244d
+            const grayColor = [100, 116, 139]; // slate-500
+
+            // Base64 encoded euno.svg to avoid CORS issues on local execution
+            const eunoSvgDataUri = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgaWQ9IkxheWVyXzIiIGRhdGEtbmFtZT0iTGF5ZXIgMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjMxLjgzIDU2LjE4Ij4NCiAgPGRlZnM+DQogICAgPHN0eWxlPg0KICAgICAgLmNscy0xIHsNCiAgICAgICAgZmlsbDogIzAwNTA5MDsNCiAgICAgIH0NCg0KICAgICAgLmNscy0yIHsNCiAgICAgICAgZmlsbDogIzAwMjQ0ZDsNCiAgICAgIH0NCiAgICA8L3N0eWxlPg0KICA8L2RlZnM+DQogIDxnIGlkPSJDYXBhXzEiIGRhdGEtbmFtZT0iQ2FwYSAxIj4NCiAgICA8Zz4NCiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTExMC4zNCw3LjQ3djQwLjU3YzAsLjk5LS4xOSwxLjkzLS41NiwyLjc5LS4zNi44NS0uOTIsMS42NC0xLjY0LDIuMzQtLjczLjcxLTEuNTMsMS4yNC0yLjM5LDEuNTktLjg2LjM2LTEuOC41NC0yLjc4LjU0cy0xLjkyLS4xOC0yLjc4LS41NGMtLjg0LS4zNS0xLjYzLS44OS0yLjM0LTEuNTktLjcxLS43MS0xLjI0LTEuNS0xLjYtMi4zNS0uMS0uMjItLjE4LS40Ni0uMjQtLjY5LS41Mi41LTEuMDcuOTYtMS42MywxLjQtMS4yMi45NC0yLjU3LDEuNzYtNC4wMSwyLjQyLTEuNDYuNjctMy4wMiwxLjE4LTQuNjEsMS41Mi0xLjYuMzMtMy4zLjUtNS4wMy41LTMuMTUsMC02LjA0LS41MS04LjU5LTEuNTEtMi41Ny0xLjAyLTQuODYtMi41NS02LjgtNC41Ny0xLjk0LTIuMDItMy40Mi00LjQ1LTQuMzktNy4yNS0uOTUtMi43NS0xLjQ0LTUuOTItMS40NC05LjQyVjcuNDdjMC0uOTkuMTgtMS45Mi41NC0yLjc4LjM1LS44NC44OS0xLjYzLDEuNi0yLjM0LjcxLS43MSwxLjUtMS4yNCwyLjM1LTEuNi44Ni0uMzYsMS43OS0uNTQsMi43OC0uNTRzMS45OC4xOCwyLjg1LjUzYy44OC4zNiwxLjY4LjksMi4zOCwxLjYuNzEuNzEsMS4yNCwxLjUsMS42LDIuMzUuMzYuODYuNTQsMS43OS41NCwyLjc4djIzLjg4YzAsMS42Ni4yNiwzLjE4Ljc4LDQuNS41MSwxLjMsMS4yOCwyLjQ2LDIuMzEsMy40NSwxLjAzLDEsMi4xOCwxLjc2LDMuNDMsMi4yNSwxLjI0LjUsMi42My43NSw0LjExLjc1czIuOTgtLjI3LDQuMjctLjgxYzEuMjgtLjUzLDIuNDYtMS4zNSwzLjUyLTIuNDQuOTQtLjk2LDEuNjctMi4wNCwyLjE4LTMuMTkuNTItMS4xOC44NC0yLjQ3Ljk0LTMuODQuMDEtLjE4LjAzLS4zNi4wMy0uNTUsMC0uMTguMDEtLjM3LjAxLS41NlY3LjQ3YzAtLjk5LjE4LTEuOTIuNTQtMi43OC4zNi0uODUuOS0xLjY0LDEuNTktMi4zNC43MS0uNzEsMS41LTEuMjQsMi4zNS0xLjYuODYtLjM2LDEuNzktLjU0LDIuNzgtLjU0czEuOTIuMTgsMi43OS41NCwxLjY2Ljg5LDIuMzgsMS41OGMuNzMuNzEsMS4yOCwxLjUsMS42NSwyLjM1LjM3Ljg2LjU2LDEuOC41NiwyLjc5WiIvPg0KICAgICAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTY4Ljk3LDIyLjk2djI1Ljc0YzAsLjk5LS4xOSwxLjkyLS41NiwyLjc5LS4zNi44NS0uOTIsMS42NC0xLjY0LDIuMzQtLjczLjcxLTEuNTMsMS4yNC0yLjM4LDEuNTktLjg2LjM1LTEuOC41NC0yLjc4LjU0cy0xLjkyLS4xOC0yLjc4LS41NGMtLjg0LS4zNS0xLjY0LS44OS0yLjM0LTEuNi0uNy0uNzEtMS4yNC0xLjQ5LTEuNi0yLjM1LS4zNi0uODUtLjU0LTEuNzktLjU0LTIuNzh2LTIzLjg4YzAtMS43MS0uMjYtMy4yNC0uNzgtNC41Ny0uNTEtMS4zLTEuMjgtMi40NS0yLjMtMy40My0xLjAzLS45OC0yLjE5LTEuNzMtMy40My0yLjIxLTEuMjUtLjQ5LTIuNjQtLjc0LTQuMTItLjc0cy0yLjk4LjI3LTQuMjguODFjLTEuMjguNTQtMi40NiwxLjM2LTMuNTEsMi40NC0xLjA1LDEuMDgtMS44NCwyLjMxLTIuMzcsMy42NS0uNTIsMS4zNS0uNzksMi44Ni0uNzksNC40OXYyMy40NWMwLC45OS0uMTksMS45Mi0uNTYsMi43OS0uMzYuODUtLjkyLDEuNjQtMS42NCwyLjM0LS43My43MS0xLjU0LDEuMjQtMi4zOSwxLjU5LS44NS4zNS0xLjc5LjU0LTIuNzguNTRzLTEuOTItLjE4LTIuNzgtLjU0Yy0uODQtLjM1LTEuNjMtLjg5LTIuMzQtMS41OS0uNzEtLjcxLTEuMjQtMS41LTEuNi0yLjM1LS4zNi0uODUtLjU0LTEuNzktLjU0LTIuNzhWOC4xM2MwLS45OS4xOC0xLjkyLjU0LTIuNzcuMzYtLjg2LjktMS42NCwxLjU5LTIuMzQuNzEtLjcxLDEuNS0xLjI0LDIuMzUtMS42Ljg2LS4zNiwxLjc5LS41NCwyLjc4LS41NHMxLjkyLjE4LDIuNzkuNTRjLjg2LjM1LDEuNjYuODksMi4zOCwxLjU4LjczLjcxLDEuMjgsMS41LDEuNjUsMi4zNS4xLjIyLjE4LjQ0LjI1LjY3LjQ4LS40OC45OS0uOTIsMS41My0xLjM0LDEuMi0uOTUsMi41NS0xLjc3LDQuMDItMi40NSwxLjQ1LS42NywzLTEuMTgsNC42My0xLjUyLDEuNjMtLjMzLDMuMzUtLjUsNS4xMi0uNSwzLjE1LDAsNi4wNC41MSw4LjU5LDEuNTIsMi41NywxLjAxLDQuODYsMi41NSw2LjgsNC41NywxLjk0LDIuMDIsMy40Miw0LjQ2LDQuMzksNy4yNS45NiwyLjc2LDEuNDQsNS45MiwxLjQ0LDkuNDJaIi8+DQogICAgICA8Zz4NCiAgICAgICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMTk0LjkyLDE3LjMxYy02LjU3LDcuMDItNC44NSwyMC41NCw0LjA2LDI0LjY3LTIuODgsMS4xMi00LjkxLDMuODctNC45MSw3LjA5LDAsMi4zOCwxLjExLDQuNTEsMi44Niw1LjkxLTIwLjIyLTUuMDQtMjYuODYtMzIuMjUtMTIuMDItNDYuNzksNC41Mi00Ljk0LDE4LjE4LTExLjE1LDIzLjk1LTYsMi40OCwyLjM3LDIuNDgsNi42NywwLDkuMDMtNC4wMywzLjY4LTguNTkuMDMtMTMuOTQsNi4wOVoiLz4NCiAgICAgICAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMjMxLjgyLDI4LjA3Yy4zMywxMi4zNC04LjE3LDIzLjk4LTIwLjIsMjYuOTEtMy42Ny43Mi04Ljc0LDIuMS0xMS43OS0uOTgtMi40Ny0yLjM2LTIuNDctNi42NywwLTkuMDIsMy45Ni0zLjY1LDguNjQtLjA1LDEzLjkzLTYuMDksNi41OC03LjA1LDQuODQtMjAuNTktNC4xNC0yNC43MSwyLjkxLTEuMSw0Ljk3LTMuODcsNC45Ny03LjEyLDAtMi4zNy0xLjExLTQuNDktMi44NC01Ljg5LDExLjksMy4wMywyMC40MiwxNC41NiwyMC4wNiwyNi45WiIvPg0KICAgICAgPC9nPg0KICAgICAgPGc+DQogICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTUxLjYxLDI1LjczYy0uMDctLjg4LS4xNy0xLjc2LS4zMS0yLjYyLS4yNC0xLjU4LS42MS0zLjE0LTEuMDktNC42NC0uNDgtMS40OS0xLjA4LTIuOTYtMS43OS00LjM3LTEuMDktMi4xNy0yLjQyLTQuMTQtMy45NC01Ljg1LTEuNTMtMS43Mi0zLjI5LTMuMjItNS4yNC00LjQ3LTEuOTYtMS4yNi00LjA5LTIuMjEtNi4zMi0yLjg0LTIuMjMtLjYzLTQuNjItLjk0LTcuMTEtLjk0LTIuMzUsMC00LjY0LjMxLTYuOC45Mi0yLjE3LjYxLTQuMjYsMS41My02LjI0LDIuNzQtMS45NywxLjIxLTMuNzYsMi42OS01LjMyLDQuMzktMS41NSwxLjY5LTIuOTEsMy42NS00LjA0LDUuODItLjc0LDEuNDItMS4zNywyLjkyLTEuODcsNC40Ni0uNSwxLjUzLS44OCwzLjE1LTEuMTMsNC43OS0uMTQuODYtLjI0LDEuNzYtLjMxLDIuNjYtLjA3LjktLjEsMS44Mi0uMSwyLjc1cy4wMywxLjg1LjExLDIuNzZjLjAzLjQ0LjA4Ljg5LjEzLDEuMzIuMDUuNDUuMTIuOS4xOSwxLjM0LjA1LjMzLjExLjY1LjE3Ljk3aDQ0LjYyYy45MSwwLDEuNzctLjE2LDIuNTQtLjQ4Ljc4LS4zMywxLjQ5LS44MSwyLjExLTEuNDUuNjEtLjYzLDEuMDctMS4zNCwxLjM4LTIuMS4zMS0uNzYuNDctMS41OS40Ny0yLjQ3cy0uMDMtMS44MS0uMS0yLjY5Wk0xOC4yNywxNS42YzEuMTMtMSwyLjMyLTEuNzUsMy41Ny0yLjI1LDEuMjYtLjUsMi41Ny0uNzUsMy45NS0uNzVzMi43LjI1LDMuOTQuNzVjMS4yNC41LDIuNDIsMS4yNSwzLjUzLDIuMjUsMS4xMSwxLDIsMi4xNCwyLjY4LDMuNDIuNjgsMS4yOCwxLjE1LDIuNzAsMS40MSw0LjI3SDE0LjEzYy4yNS0xLjU2LjczLTIuOTgsMS40Mi00LjI3LjY5LTEuMjgsMS42LTIuNDIsMi43Mi0zLjQyWiIvPg0KICAgICAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik00OC4yMiw0Ni4wOGMwLC43LS4xMSwxLjM4LS4zMiwyLjAzLS4yMS42NC0uNTIsMS4yNy0uOTMsMS44NS0uNDEuNTktLjksMS4wOS0xLjQzLDEuNS0uNTMuNC0xLjEyLjcxLTEuNzcuOTMtMi45MSwxLjI1LTUuODQsMi4yLTguNywyLjgzLTIuODkuNjMtNS43OC45NS04LjYyLjk1LTIuNTYsMC01LjAxLS4zLTcuMjgtLjg4LTIuMjktLjU5LTQuNDYtMS40OC02LjQ1LTIuNjYtMS45OS0xLjE4LTMuNzktMi42LTUuMzUtNC4yNS0xLjU2LTEuNjQtMi45MS0zLjUzLTQuMDItNS42NC0uNzItMS4zNS0xLjMzLTIuNzgtMS44Mi00LjI0LS4zOC0xLjE2LS43LTIuMzctLjk0LTMuNmgxNS4wOWMuMzEuODguNywxLjY5LDEuMTQsMi40Mi42NywxLjEsMS41MSwyLjA1LDIuNDksMi44NC45OC43OCwyLjA5LDEuMzcsMy4zMSwxLjc3LDEuMjQuNCwyLjY0LjYsNC4xNS42LDEuODQuMDMsMy43NS0uMTgsNS43LS42NSwxLjk3LS40Nyw0LjAzLTEuMjEsNi4xMy0yLjE5bC4xNy0uMDZjLjU0LS4xNiwxLS4yNywxLjQtLjM1LjQ0LS4wOS44LS4xMywxLjEtLjEzLjk1LDAsMS44NC4xNywyLjY2LjUxLjgyLjM0LDEuNTcuODUsMi4yNCwxLjUyLjY3LjY3LDEuMTgsMS40MiwxLjUyLDIuMjQuMzQuODIuNTEsMS43MS41MSwyLjY2WiIvPg0KICAgICAgPC9nPg0KICAgIDwvZz4NCiAgPC9nPg0KPC9zdmc+";
+
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+            const img = new Image();
+            img.onload = function () {
+                canvas.width = img.width;
+                canvas.height = img.height;
+                ctx.drawImage(img, 0, 0);
+                const pngDataUri = canvas.toDataURL('image/png');
+
+                // Add the SVG-converted-to-PNG to the PDF
+                doc.addImage(pngDataUri, 'PNG', 155, 15, 35, 8.5);
+                generateContent();
+            };
+            img.src = eunoSvgDataUri;
+
+            function generateContent() {
+                // Title
+                doc.setFontSize(20);
+                doc.setTextColor(navyColor[0], navyColor[1], navyColor[2]);
+                doc.text("Cotización de Servicios LMS", 20, 40);
+
+                // Date
+                const today = new Date();
+                const dateString = today.toLocaleDateString('es-CO', { year: 'numeric', month: 'long', day: 'numeric' });
+                doc.setFontSize(10);
+                doc.setTextColor(grayColor[0], grayColor[1], grayColor[2]);
+                doc.setFont("helvetica", "normal");
+                doc.text(`Fecha: ${dateString}`, 20, 50);
+
+                let currentY = 70;
+
+                // Details Section
+                doc.setFontSize(14);
+                doc.setTextColor(navyColor[0], navyColor[1], navyColor[2]);
+                doc.setFont("helvetica", "bold");
+                doc.text("Detalles del Plan", 20, currentY);
+                currentY += 10;
+
+                doc.setDrawColor(200, 200, 200);
+                doc.line(20, currentY, 190, currentY);
+                currentY += 10;
+
+                // Base
+                doc.setFontSize(12);
+                doc.setFont("helvetica", "normal");
+                doc.setTextColor(0, 0, 0);
+                doc.text("Plan Core Base (500 usuarios)", 20, currentY);
+                doc.setFont("helvetica", "bold");
+                doc.text("$2.300.000", 190, currentY, { align: "right" });
+                currentY += 10;
+
+                // Extra Users
+                let users = parseInt(userCountDisplay.value) || 500;
+                const extraUsers = Math.max(0, users - 500);
+                if (extraUsers > 0) {
+                    doc.setFont("helvetica", "normal");
+                    doc.text(`Usuarios Adicionales (${formatNumber(extraUsers)} usuarios)`, 20, currentY);
+                    doc.setFont("helvetica", "bold");
+                    doc.text(extraUsersCostDisplay.textContent, 190, currentY, { align: "right" });
+                    currentY += 10;
+                }
+
+                // Add-ons
+                let hasAddons = false;
+                doc.setFont("helvetica", "normal");
+
+                addonCheckboxes.forEach(checkbox => {
+                    if (checkbox.checked) {
+                        if (!hasAddons) {
+                            doc.text("Módulos Add-ons Seleccionados:", 20, currentY);
+                            currentY += 8;
+                            hasAddons = true;
+                        }
+                        const name = checkbox.nextElementSibling.nextElementSibling.textContent;
+                        doc.setFontSize(10);
+                        doc.setTextColor(grayColor[0], grayColor[1], grayColor[2]);
+                        doc.text(`• ${name}`, 30, currentY);
+                        currentY += 6;
+                    }
+                });
+
+                if (hasAddons) {
+                    currentY += 4;
+                } else {
+                    doc.setFontSize(12);
+                    doc.setTextColor(0, 0, 0);
+                }
+
+                // SLA
+                doc.setFontSize(12);
+                doc.setTextColor(0, 0, 0);
+                doc.setFont("helvetica", "normal");
+                let selectedSLA = "Silver";
+                slaRadios.forEach(radio => {
+                    if (radio.checked) {
+                        selectedSLA = radio.nextElementSibling.firstElementChild.textContent;
+                    }
+                });
+                doc.text(`Nivel de Servicio (SLA): ${selectedSLA}`, 20, currentY);
+
+                // Total Addons/SLA Cost
+                currentY += 8;
+                doc.text("Costo Total Módulos & SLA", 20, currentY);
+                doc.setFont("helvetica", "bold");
+                doc.text(addonsTotalCostDisplay.textContent, 190, currentY, { align: "right" });
+                currentY += 10;
+
+                // Total Line
+                currentY += 5;
+                doc.setDrawColor(200, 200, 200);
+                doc.line(20, currentY, 190, currentY);
+                currentY += 15;
+
+                // Total Monthly
+                doc.setFontSize(16);
+                doc.setTextColor(navyColor[0], navyColor[1], navyColor[2]);
+                doc.text("Total Mensual Estimado", 20, currentY);
+
+                doc.setFontSize(20);
+                doc.setTextColor(primaryColor[0], primaryColor[1], primaryColor[2]);
+                doc.text(`$${totalPriceDisplay.textContent} COP`, 190, currentY, { align: "right" });
+
+                currentY += 15;
+                doc.setFontSize(9);
+                doc.setTextColor(grayColor[0], grayColor[1], grayColor[2]);
+                doc.setFont("helvetica", "italic");
+                doc.text("* Validez de la cotización: 30 días. Sujeto a términos contractuales.", 20, currentY);
+
+                // Footer
+                doc.setFontSize(10);
+                doc.text("Euno Platform - www.euno.com", 105, 280, { align: "center" });
+
+                // Save PDF
+                doc.save("Cotizacion_Euno.pdf");
+            }
+        });
+    </script>
+</body>
+
+</html>
